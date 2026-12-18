@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Savings Goal Calculator: How Much to Save Each Month</title>
+<meta name="description" content="Free savings goal calculator. Enter a target, a deadline in months, what you have saved and an optional interest rate to get the monthly amount.">
+<link rel="canonical" href="https://plainsums.github.io/savings-goal-calculator.html">
+<link rel="alternate" hreflang="en" href="https://plainsums.github.io/savings-goal-calculator.html">
+<link rel="alternate" hreflang="fr" href="https://plainsums.github.io/fr/calculateur-objectif-epargne.html">
+<link rel="alternate" hreflang="x-default" href="https://plainsums.github.io/savings-goal-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Savings Goal Calculator: How Much to Save Each Month">
+<meta property="og:description" content="Free savings goal calculator. Enter a target, a deadline in months, what you have saved and an optional interest rate to get the monthly amount.">
+<meta property="og:url" content="https://plainsums.github.io/savings-goal-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="robots" content="index,follow">
+<meta name="google-site-verification" content="22GsSWkKh2NeA414QcYUugvUCB11WVtmDGvMeFvhcII">
+<meta name="google-site-verification" content="VtLd6K3nq2EZUR60jIhC34Pdx0NRMUnljtYflyt6xPs">
+<meta name="msvalidate.01" content="7D8F5280A9CDC05D3D39A5CFA277EAE4">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F5EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1312" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=aafa72ab72">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate how much to save per month?", "acceptedAnswer": {"@type": "Answer", "text": "Subtract what you have from the target and divide by the number of months. With interest, use the formula above or this calculator."}}, {"@type": "Question", "name": "Does it include interest?", "acceptedAnswer": {"@type": "Answer", "text": "Optionally. Enter an annual rate; leave it at 0 to ignore interest."}}, {"@type": "Question", "name": "What if I already have enough?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator says no further deposits are needed when your current savings alone reach the target."}}, {"@type": "Question", "name": "Does it account for inflation or taxes?", "acceptedAnswer": {"@type": "Answer", "text": "No. It shows nominal amounts only."}}, {"@type": "Question", "name": "Is my data stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything is calculated in your browser."}}]}</script>
+</head>
+<body class="page-tool tool-savings">
+<svg class="sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="i-invoice" viewBox="0 0 24 24"><path d="M6 2.75h8.5L19 7.25v14H6z"/><path d="M14.5 2.75v4.5H19"/><path d="M9 9h3M9 12.5h7M9 16h7"/></symbol><symbol id="i-debt" viewBox="0 0 24 24"><path d="M3 5h4v4h4v4h4v4h6"/><path d="m18 14 3 3-3 3"/></symbol><symbol id="i-budget" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4M12 12H3"/></symbol><symbol id="i-reorder" viewBox="0 0 24 24"><path d="M3.5 7.75 12 3.25l8.5 4.5v8.5L12 20.75l-8.5-4.5z"/><path d="M3.5 7.75 12 12.25l8.5-4.5M12 12.25v8.5"/></symbol><symbol id="i-rate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="i-margin" viewBox="0 0 24 24"><path d="M3 12.5V4a1 1 0 0 1 1-1h8.5L21 11.5 12.5 20z"/><circle cx="8" cy="8" r="1.5"/></symbol><symbol id="i-vat" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="m9.5 14 5-5.5"/><circle cx="9.75" cy="9.25" r=".9"/><circle cx="14.25" cy="13.75" r=".9"/></symbol><symbol id="i-breakeven" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M6 17 19 6M6 10h13"/><circle cx="14.3" cy="10" r="1.6"/></symbol><symbol id="i-savings" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6"/><path d="M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/><path d="M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></symbol><symbol id="i-ccpay" viewBox="0 0 24 24"><rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2"/><path d="M2.75 9.5h18.5M6.5 15h4"/></symbol><symbol id="i-loan" viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5"/><path d="M5.5 10.5v7M10 10.5v7M14 10.5v7M18.5 10.5v7M3 20.25h18"/></symbol><symbol id="i-late" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.75h5M12 2.75V5"/></symbol><symbol id="i-discount" viewBox="0 0 24 24"><path d="m5 19 14-14"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol><symbol id="i-free" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.5 2.5L16 9.5"/></symbol><symbol id="i-nosignup" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5M4 4l16 16"/></symbol><symbol id="i-browser" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6 6.75h.01M8.5 6.75h.01"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5v-3a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-sheet" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17M3.5 14h17M9.5 4v16"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site no-print">
+<div class="wrap topbar">
+<a class="brand" href="./"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#0B6B5D"/><rect x="8" y="10.6" width="16" height="3.8" rx="1.9" fill="#fff"/><rect x="8" y="17.6" width="16" height="3.8" rx="1.9" fill="#F2B24C"/></svg><span class="wordmark">Plain <span>Sums</span></span></a>
+<a class="lang" href="fr/calculateur-objectif-epargne.html" hreflang="fr" lang="fr"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg>Français</a>
+</div>
+<nav class="toolnav" aria-label="Tools"><div class="wrap"><ul><li><a href="invoice-generator.html">Invoice</a></li><li><a href="late-payment-interest-calculator.html">Late payment interest</a></li><li><a href="freelance-hourly-rate-calculator.html">Hourly rate</a></li><li><a href="vat-sales-tax-calculator.html">VAT &amp; sales tax</a></li><li><a href="profit-margin-calculator.html">Margin &amp; markup</a></li><li><a href="discount-calculator.html">Discount</a></li><li><a href="break-even-calculator.html">Break-even</a></li><li><a href="reorder-point-calculator.html">Reorder point</a></li><li><a href="50-30-20-budget-calculator.html">50/30/20 budget</a></li><li><a href="savings-goal-calculator.html" aria-current="page">Savings goal</a></li><li><a href="debt-payoff-calculator.html">Debt payoff</a></li><li><a href="credit-card-payoff-calculator.html">Card payoff</a></li><li><a href="loan-payment-calculator.html">Loan payment</a></li></ul></div></nav>
+</header>
+<main id="main">
+<div class="wrap page">
+<nav class="crumbs no-print" aria-label="Breadcrumb"><a href="./">Plain Sums</a><span aria-hidden="true">/</span><span aria-current="page">Savings goal calculator</span></nav>
+<div class="page-head"><span class="tile-ico" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-savings"/></svg></span><div>
+<h1>Savings Goal Calculator: Monthly Amount to Reach Your Target</h1>
+<p class="lead">Enter what you want to save, how many months you have and what you already have set aside. Add an interest rate if the money will sit in an account that pays interest.</p>
+</div></div>
+<div class="tool">
+<form id="sv-form" onsubmit="return false" autocomplete="off">
+<div class="row two">
+<div><label for="target">Savings goal</label><input id="target" type="number" inputmode="decimal" step="any" min="0" value="10000"></div>
+<div><label for="current">Already saved</label><input id="current" type="number" inputmode="decimal" step="any" min="0" value="1000"></div>
+<div><label for="months">Months until the deadline</label><input id="months" type="number" inputmode="numeric" step="1" min="1" value="24"></div>
+<div><label for="apr">Annual interest rate % (optional, 0 for none)</label><input id="apr" type="number" inputmode="decimal" step="any" min="0" value="0"></div>
+</div>
+</form>
+<div id="results" aria-live="polite"></div>
+</div>
+<aside id="buybox" class="buybox no-print" data-product="monthly-budget-debt-payoff" aria-labelledby="bb-title">
+<figure class="bb-shot"><a class="shot" href="assets/previews/budget-vs-actual.svg"><img src="assets/previews/budget-vs-actual.svg" width="841" height="731" loading="lazy" decoding="async" alt="Preview of the BudgetVsActual tab in the Monthly Budget &amp; Debt Payoff Planner spreadsheet, with its built-in sample data"></a><figcaption>Real BudgetVsActual tab from the file, with its built-in sample data. <a href="assets/previews/budget-debt-planner.svg">See the DebtPlanner tab</a></figcaption></figure>
+<div class="bb-body">
+<p class="eyebrow"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-sheet"/></svg>Spreadsheet template</p>
+<h2 id="bb-title">Want this in a spreadsheet?</h2>
+<p class="bb-name">Monthly Budget &amp; Debt Payoff Planner <span class="tag">Excel + Google Sheets</span></p>
+<p class="bb-price"><b>USD 10</b> <span>one-time payment</span></p>
+<ul class="checks"><li>Monthly budget with planned vs actual spending</li><li>Debt payoff planner comparing snowball and avalanche</li><li>Transaction log and yearly overview</li><li>One .xlsx file for Excel and Google Sheets, no macros</li></ul>
+<a class="btn btn-lg" data-checkout href="https://buy.polar.sh/polar_cl_c85uKwDKWlTV2FzrCEQFKmzt2wjGlusjcBDrA0CcLi7" rel="noopener">Get the template<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+<p class="fine">Opens Polar's checkout page. The calculator above stays free.</p>
+</div>
+</aside>
+<article class="prose no-print">
+<h2>How the calculation works</h2>
+<p>With no interest, the answer is plain division: (target - current savings) / months. With interest, your existing savings grow and each deposit earns interest for the months it stays in the account, so you need to deposit slightly less than the plain division suggests. The calculator assumes one deposit at the end of every month and interest added monthly at the annual rate divided by 12.</p>
+<h2>The formula</h2>
+<ul><li>Monthly rate r = annual rate / 12</li><li>Growth g = (1 + r) ^ months</li><li>Monthly deposit = (target - current x g) x r / (g - 1)</li><li>With r = 0: monthly deposit = (target - current) / months</li></ul>
+<p>If your current savings already grow to the target by the deadline, the calculator tells you no further deposits are needed.</p>
+<h2>Worked example</h2>
+<p>You want 10,000 in 24 months and have 1,000 saved. With no interest you need 9,000 / 24 = 375 a month. At 3% a year in an account that pays monthly, the same goal needs about 361.83 a month, because roughly 316 of the target comes from interest.</p>
+<h2>Getting realistic results</h2>
+<p>Interest rates change, many accounts pay less than they advertise on small balances, and interest may be taxable, so treat the interest figure as an estimate and try 0% as a cautious case. Inflation can also make the money worth less when you spend it. If the monthly amount is more than your budget allows, lengthen the deadline or lower the target rather than assuming a higher return. Short goals, such as an emergency fund or a deposit, are usually best kept in simple, accessible accounts. This tool is a planning aid and not financial advice.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><details><summary>How do I calculate how much to save per month?</summary><p>Subtract what you have from the target and divide by the number of months. With interest, use the formula above or this calculator.</p></details><details><summary>Does it include interest?</summary><p>Optionally. Enter an annual rate; leave it at 0 to ignore interest.</p></details><details><summary>What if I already have enough?</summary><p>The calculator says no further deposits are needed when your current savings alone reach the target.</p></details><details><summary>Does it account for inflation or taxes?</summary><p>No. It shows nominal amounts only.</p></details><details><summary>Is my data stored?</summary><p>No. Everything is calculated in your browser.</p></details></div>
+</article>
+<section class="more no-print" aria-labelledby="more-h"><h2 id="more-h">More free tools</h2>
+<ul class="chip-grid"><li><a href="invoice-generator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-invoice"/></svg>Invoice generator</a></li><li><a href="late-payment-interest-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-late"/></svg>Late payment interest calculator</a></li><li><a href="freelance-hourly-rate-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-rate"/></svg>Freelance hourly rate calculator</a></li><li><a href="vat-sales-tax-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-vat"/></svg>VAT &amp; sales tax calculator</a></li><li><a href="profit-margin-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-margin"/></svg>Profit margin &amp; markup calculator</a></li><li><a href="discount-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-discount"/></svg>Discount calculator</a></li><li><a href="break-even-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-breakeven"/></svg>Break-even calculator</a></li><li><a href="reorder-point-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-reorder"/></svg>Reorder point calculator</a></li><li><a href="50-30-20-budget-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-budget"/></svg>50/30/20 budget calculator</a></li><li><a href="debt-payoff-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-debt"/></svg>Debt payoff calculator</a></li><li><a href="credit-card-payoff-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-ccpay"/></svg>Credit card payoff calculator</a></li><li><a href="loan-payment-calculator.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-loan"/></svg>Loan payment calculator</a></li></ul></section>
+</div>
+</main>
+<footer class="site no-print"><div class="wrap foot">
+<div class="foot-about"><a class="brand" href="./"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#0B6B5D"/><rect x="8" y="10.6" width="16" height="3.8" rx="1.9" fill="#fff"/><rect x="8" y="17.6" width="16" height="3.8" rx="1.9" fill="#F2B24C"/></svg><span class="wordmark">Plain <span>Sums</span></span></a>
+<p>Built with AI assistance by an independent studio. Calculators give estimates for planning, not financial, tax or legal advice.</p></div>
+<div><p class="foot-h">Tools</p><ul class="foot-tools"><li><a href="invoice-generator.html">Invoice generator</a></li><li><a href="late-payment-interest-calculator.html">Late payment interest calculator</a></li><li><a href="freelance-hourly-rate-calculator.html">Freelance hourly rate calculator</a></li><li><a href="vat-sales-tax-calculator.html">VAT &amp; sales tax calculator</a></li><li><a href="profit-margin-calculator.html">Profit margin &amp; markup calculator</a></li><li><a href="discount-calculator.html">Discount calculator</a></li><li><a href="break-even-calculator.html">Break-even calculator</a></li><li><a href="reorder-point-calculator.html">Reorder point calculator</a></li><li><a href="50-30-20-budget-calculator.html">50/30/20 budget calculator</a></li><li><a href="savings-goal-calculator.html">Savings goal calculator</a></li><li><a href="debt-payoff-calculator.html">Debt payoff calculator</a></li><li><a href="credit-card-payoff-calculator.html">Credit card payoff calculator</a></li><li><a href="loan-payment-calculator.html">Loan payment calculator</a></li></ul></div>
+<div><p class="foot-h">Plain Sums</p><ul><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="./">All tools</a></li><li><a href="fr/calculateur-objectif-epargne.html" hreflang="fr" lang="fr">Français</a></li></ul></div>
+</div></footer>
+<script src="products.js?v=7114f1dbf8"></script>
+<script src="assets/calc.js?v=0b1a6f2fa7"></script>
+<script src="assets/common.js?v=de608af717"></script>
+<script src="assets/savings.js?v=e653f4a4f4"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c51ea8a5373340d5966a91b7be7c4b7e"}'></script>
+</body>
+</html>
